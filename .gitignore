@@ -1,0 +1,7 @@
+*.swp
+.ipynb_checkpoints/
+.jupyter/
+.local/
+.bash*
+.gitconfig
+.profile
